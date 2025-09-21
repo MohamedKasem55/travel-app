@@ -1,0 +1,77 @@
+[
+  {
+    "flightNumber": "AA773",
+    "departure": {
+      "iata": "DXB",
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "dateTime": "2025-11-18T00:12"
+    },
+    "arrival": {
+      "iata": "JNB",
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "dateTime": "2025-11-18T07:12"
+    }
+  },
+  {
+    "flightNumber": "AA483",
+    "departure": {
+      "iata": "SYD",
+      "city": "Sydney",
+      "country": "Australia",
+      "dateTime": "2025-10-13T05:12"
+    },
+    "arrival": {
+      "iata": "HND",
+      "city": "Tokyo",
+      "country": "Japan",
+      "dateTime": "2025-10-13T18:12"
+    }
+  },
+  {
+    "flightNumber": "QF597",
+    "departure": {
+      "iata": "LHR",
+      "city": "London",
+      "country": "United Kingdom",
+      "dateTime": "2025-11-11T07:12"
+    },
+    "arrival": {
+      "iata": "ICN",
+      "city": "Seoul",
+      "country": "South Korea",
+      "dateTime": "2025-11-11T18:12"
+    }
+  },
+  {
+    "flightNumber": "AA485",
+    "departure": {
+      "iata": "LHR",
+      "city": "London",
+      "country": "United Kingdom",
+      "dateTime": "2025-09-20T06:12"
+    },
+    "arrival": {
+      "iata": "SIN",
+      "city": "Singapore",
+      "country": "Singapore",
+      "dateTime": "2025-09-20T13:12"
+    }
+  },
+  {
+    "flightNumber": "BA315",
+    "departure": {
+      "iata": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "dateTime": "2025-09-28T14:12"
+    },
+    "arrival": {
+      "iata": "LHR",
+      "city": "London",
+      "country": "United Kingdom",
+      "dateTime": "2025-09-28T16:12"
+    }
+  }
+]
